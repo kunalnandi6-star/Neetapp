@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="hs_bg">#17331F</color>
+    <color name="hs_icon_bg">#2C5A33</color>
+    <style name="AppTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">#1F3D24</item>
+        <item name="android:navigationBarColor">#0F1F13</item>
+        <item name="android:windowBackground">@color/hs_bg</item>
+        <item name="android:colorAccent">#5AA35F</item>
+    </style>
+</resources>
